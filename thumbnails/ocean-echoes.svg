@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081226"/>
+      <stop offset="45%" stop-color="#112b4a"/>
+      <stop offset="80%" stop-color="#1b5d72"/>
+      <stop offset="100%" stop-color="#2bb9ad"/>
+    </linearGradient>
+    <radialGradient id="moonHalo" cx="72%" cy="24%" r="36%">
+      <stop offset="0%" stop-color="#9ff7ed" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#2bb9ad" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#081226" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="echoGlow" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#1b6b7a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#071122" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c7a82" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0f3454" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#249e9d" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0b2642" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="wave3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#154c66"/>
+      <stop offset="100%" stop-color="#06101f"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#a7fff4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <radialGradient id="vig" cx="50%" cy="50%" r="72%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#040914" stop-opacity="0.6"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="640" fill="url(#nightSky)"/>
+  <rect width="640" height="640" fill="url(#moonHalo)"/>
+  <rect width="640" height="640" fill="url(#echoGlow)"/>
+
+  <!-- Starry sky -->
+  <g fill="#d8fffb">
+    <circle cx="72" cy="76" r="1.8" opacity="0.85"/>
+    <circle cx="144" cy="132" r="1.4" opacity="0.65"/>
+    <circle cx="218" cy="64" r="2.1" opacity="0.9"/>
+    <circle cx="294" cy="112" r="1.3" opacity="0.6"/>
+    <circle cx="352" cy="58" r="1.6" opacity="0.75"/>
+    <circle cx="106" cy="212" r="1.5" opacity="0.55"/>
+    <circle cx="256" cy="186" r="1.2" opacity="0.5"/>
+    <circle cx="566" cy="88" r="1.8" opacity="0.8"/>
+    <circle cx="592" cy="196" r="1.4" opacity="0.65"/>
+    <circle cx="48" cy="158" r="1.2" opacity="0.5"/>
+    <circle cx="394" cy="156" r="1.6" opacity="0.7"/>
+  </g>
+
+  <!-- Crescent moon -->
+  <circle cx="458" cy="154" r="52" fill="#8ff5ea" opacity="0.28" filter="url(#glow)"/>
+  <path d="M472 110 A46 46 0 1 0 498 186 A36 36 0 1 1 472 110 Z" fill="#e6fffc"/>
+
+  <!-- Sonic echo rings -->
+  <g fill="none" stroke="#72f5e6" stroke-width="1.5">
+    <ellipse cx="320" cy="360" rx="95" ry="24" opacity="0.34"/>
+    <ellipse cx="320" cy="360" rx="165" ry="42" opacity="0.22"/>
+    <ellipse cx="320" cy="360" rx="235" ry="60" opacity="0.14"/>
+  </g>
+
+  <!-- Layered bioluminescent ocean waves -->
+  <path d="M0 370 Q110 330 220 364 T450 352 Q550 334 640 362 L640 640 L0 640 Z" fill="url(#wave1)"/>
+  <path d="M0 370 Q110 330 220 364 T450 352 Q550 334 640 362" fill="none" stroke="url(#crest)" stroke-width="3" opacity="0.75"/>
+
+  <path d="M0 430 Q140 380 280 426 T560 408 Q605 398 640 412 L640 640 L0 640 Z" fill="url(#wave2)"/>
+  <path d="M0 430 Q140 380 280 426 T560 408 Q605 398 640 412" fill="none" stroke="url(#crest)" stroke-width="3.5" filter="url(#glow)"/>
+  <path d="M0 430 Q140 380 280 426 T560 408 Q605 398 640 412" fill="none" stroke="url(#crest)" stroke-width="2.5"/>
+
+  <path d="M0 500 Q160 455 320 498 T640 482 L640 640 L0 640 Z" fill="url(#wave3)"/>
+  <path d="M0 500 Q160 455 320 498 T640 482" fill="none" stroke="url(#crest)" stroke-width="2.5" opacity="0.8"/>
+
+  <!-- Glowing bioluminescent flecks -->
+  <g fill="#8ffcf0">
+    <circle cx="182" cy="436" r="3" opacity="0.75"/>
+    <circle cx="238" cy="454" r="2" opacity="0.6"/>
+    <circle cx="386" cy="422" r="2.8" opacity="0.8"/>
+    <circle cx="462" cy="472" r="2.2" opacity="0.65"/>
+    <circle cx="310" cy="518" r="2.5" opacity="0.55"/>
+    <circle cx="136" cy="542" r="2" opacity="0.45"/>
+    <circle cx="514" cy="534" r="2.4" opacity="0.5"/>
+  </g>
+
+  <rect width="640" height="640" fill="url(#vig)"/>
+</svg>

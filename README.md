@@ -1,4 +1,4 @@
-# WaveTune
+# Rhythm
 A responsive music player for the μLearn Web Development challenge. Built with HTML, CSS and JavaScript. Includes four original synthesized instrumental demo tracks (24 seconds each), with no external dependencies.
 
 ## Run
